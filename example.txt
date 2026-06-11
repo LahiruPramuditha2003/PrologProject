@@ -1,0 +1,102 @@
+1. Show Dataset Size
+aggregate_all(count, phone(_), Count).
+
+2. Show All Phones
+list_phones.
+
+3. Show a Specific Phone Exists
+phone(s24_ultra).
+
+4. Show Phone Facts
+price(s24_ultra, Price).
+brand(s24_ultra, Brand).
+battery_capacity(s24_ultra, X).
+...
+
+5. Demonstrate Rule-Based Classification
+camera_level(s24_ultra, X).
+gaming_level(oneplus_13, X).
+battery_level(pixel_9_pro_xl, X).
+...
+
+6. Show Numerical Scores
+camera_score(s24_ultra, X).
+gaming_score(oneplus_13, X).
+battery_score(pixel_9_pro_xl, X).
+...
+
+7. Show Total Score
+total_score(s24_ultra, Score).
+
+8. Show Score Ranking
+sorted_phone_scores(X).
+
+9. Show Top Recommendations
+top_3_with_scores(X).
+top_3_phones(X).
+
+10. Budget-Based Recommendation
+recommend_under_budget(400000, X).
+
+11. Show Questionnaire System
+run_questionnaire.
+
+12. Demonstrate Profiles
+initialize_weights.
+top_3_with_scores(X).
+set_gaming_profile.
+top_3_with_scores(X).
+
+13. Show Current Weights
+show_current_weights.
+
+14. Custom Weighting
+set_custom_weights(
+10,
+3,
+5,
+4,
+2,
+5,
+3
+).
+show_current_weights.
+top_3_with_scores(X).
+
+15. Demonstrate Explanation Facility
+explain_phone(s24_ultra).
+phone_explanation_data(
+s24_ultra,
+X
+).
+
+16. Show Reasoning
+camera_reason(s24_ultra).
+gaming_reason(oneplus_13).
+battery_reason(pixel_9_pro_xl).
+...
+
+17. Show Python GUI Integration Predicates
+recommended_phone_info(
+300000,
+X
+).
+all_phone_names(X).
+phone_name_pair(X).
+
+18. Demonstrate Dynamic Knowledge Base
+add_phone_gui(
+demo_phone,
+demo,
+'Demo Phone',
+100000,
+midrange,
+5000,
+midrange,
+good,
+3
+).
+phone(demo_phone).
+list_phones.
+remove_phone_gui(demo_phone).
+phone(demo_phone).
